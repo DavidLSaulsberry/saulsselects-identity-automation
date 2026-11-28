@@ -684,12 +684,6 @@ Reports and Logs are generated locally and are not included in the public reposi
 - Repeat manual and automated provisioning benchmarks to quantify a defensible time reduction.
 - Expand unit and integration testing and secure audit-log storage.
 
-## References
-
-- [NMG Identity Automation — Diego Mora-Sanchez](https://github.com/diego-morasanchez/nmg-identity-automation): inspiration for stale-account detection, evidence-first offboarding, bulk validation and recovery workflows.
-- [Active Directory Project — Avulman](https://github.com/avulman/active-directory-project): inspiration for chronological, screenshot-based implementation documentation.
-- [Microsoft Active Directory PowerShell module](https://learn.microsoft.com/en-us/powershell/module/activedirectory/): cmdlet reference.
-
 ---
 
 **David Saulsberry**
