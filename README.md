@@ -686,6 +686,9 @@ Reports and Logs are generated locally and are not included in the public reposi
 
 ---
 
+## Inspiration 
+https://github.com/EvanHYearwood/nmg-identity-automation
+
 **David Saulsberry**
 
 [LinkedIn](https://www.linkedin.com/in/david-saulsberry/) · [GitHub](https://github.com/DavidLSaulsberry)
